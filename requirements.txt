@@ -1,0 +1,5 @@
+streamlit
+groq
+pandas
+opencv-python-headless
+qrcode[pil]
